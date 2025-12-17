@@ -1,0 +1,31 @@
+{
+	"name": "rivervanrain/cache_bench",
+	"type": "elgg-plugin",
+	"description": "Cache benchmarking in Elgg (Redis vs Files vs QueryCache)",
+    "license": "AGPL-3.0-or-later",
+	"keywords": ["development"],
+	"homepage": "https://wzm.me",
+	"authors": [
+		{
+		  "name": "Nikolai Shcherbin",
+		  "email": "support@wzm.me"
+		}
+	],
+	"autoload": {
+		"psr-4": {
+			"": "classes/"
+		}
+	},
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+	"conflict": {
+		"elgg/elgg": "<6.1"
+	},
+	"support": {
+		"source": "https://github.com/rivervanrain/cache_bench"
+	}
+}
